@@ -38,23 +38,6 @@
 - `feat/note-tagging` → 新功能分支
 - `fix/startup-crash` → 修复分支
 
-## 代码风格与测试
-
-提交 PR 前，请确保本地通过以下检查。可以在每次 commit 前也跑一遍，避免 CI 挂掉后反复修：
-
-```bash
-# 后端
-cd src-tauri
-cargo test -p floral-notepaper --lib        # 单元测试
-cargo clippy --all-targets -- -D warnings   # 静态检查
-cargo fmt --check                           # 格式检查
-
-# 前端
-npm test                                    # 单元测试
-npx oxlint                                  # 静态检查
-npx oxfmt --check                           # 格式检查
-```
-
 ## Pull Request 流程
 
 1. **先搜索** [已有 PR](https://github.com/Zongyil/Tasks/pulls)，确认没有雷同的提交，避免重复劳动
