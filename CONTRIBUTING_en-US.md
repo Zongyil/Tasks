@@ -38,23 +38,6 @@ Examples:
 - `feat/note-tagging` → new feature branch
 - `fix/startup-crash` → bug fix branch
 
-## Code Style & Testing
-
-Before submitting a PR, ensure all local checks pass. It's a good idea to run them before each commit as well to avoid CI failures:
-
-```bash
-# Backend
-cd src-tauri
-cargo test -p floral-notepaper --lib        # Unit tests
-cargo clippy --all-targets -- -D warnings   # Lint
-cargo fmt --check                           # Format check
-
-# Frontend
-npm test                                    # Unit tests
-npx oxlint                                  # Lint
-npx oxfmt --check                           # Format check
-```
-
 ## Pull Request Process
 
 1. **Search** [existing PRs](https://github.com/Zongyil/Tasks/pulls) first to avoid duplicate work
