@@ -1,4 +1,4 @@
-**简体中文** | [English](Docs/CONTRIBUTING_en-US.md)
+**简体中文** | [English](CONTRIBUTING_en-US.md)
 
 # 贡献指南
 
